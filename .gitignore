@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.gradle/
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/app/src/main/assets/web/
+*.apk
+*.idsig
+*.jks
+*.keystore
+.env
+.env.*
